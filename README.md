@@ -1,6 +1,6 @@
-# Hi, I'm Maria Contreras 👋
+# Hi, I'm Maria Contreras
 
-**AI Engineer · NLP Researcher**
+**AI Engineer · NLP Researcher · builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariacontrerasmalp)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.23943-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.23943)
@@ -9,41 +9,43 @@
 
 ---
 
-## About Me
+## About
 
-AI Engineer and applied researcher focused on **NLP for low-resource languages**, machine learning on unstructured data, and culturally significant computational problems.
+I work on **NLP for low-resource languages**, ML on unstructured data, and small products people can actually use.
 
-- 🔬 **Published researcher** — arXiv preprint on morphological tokenization for Southern Quechua (2025)
-- 🎓 Systems Engineering student, graduating 2026
-- 🏅 Certified AI Engineer & Python Developer Associate (DataCamp)
-- ☁️ Certified in Machine Learning by Google Cloud & Microsoft
-- 🖥️ Completed Computer Vision program at University of Pittsburgh
-- 🌍 Based in Belgium · Open to remote or relocation
-
----
-
-## 📄 Featured Research
-
-### [QuechuaTok](https://github.com/mcontrerasmalpar-pixel/QuechuaTok) · *Published on arXiv*
-
-Morphological Tokenization Benchmark for Southern Quechua — an agglutinative, low-resource language.
-
-Compared BPE, Unigram LM, and WordPiece against a custom morphological segmenter (PRPE). Key finding: **BPE achieved only 6.67% morphological boundary accuracy**, while the rule-based segmenter reached **83.33%** — demonstrating that fertility rate alone is insufficient for evaluating tokenizers in languages with rich morphology.
-
-📎 [arxiv.org/abs/2606.23943](https://arxiv.org/abs/2606.23943)
+- Published on arXiv: morphological tokenization for Southern Quechua
+- Systems Engineering student, graduating 2026
+- Certified AI Engineer & Python Developer Associate (DataCamp)
+- Machine Learning certifications from Google Cloud and Microsoft
+- Computer Vision program, University of Pittsburgh
+- Open to remote or relocation
 
 ---
 
-### [khipu-ml](https://github.com/mcontrerasmalpar-pixel/khipu-ml) · *Open Source*
+## Pinned
 
-Structural pattern mining on Inca khipus using unsupervised and supervised ML.
+The six repos on this profile:
 
-Applied **UMAP + HDBSCAN** for clustering and **XGBoost + SHAP** for classification on the Open Khipu Repository (Harvard). Results: 3 distinct clusters (silhouette = 0.769), F1 = 0.80 for Imperial Inca style detection, with "S-twist" identified as a key imperial signature (p = 3.7e-276).
+| Repo | What it is |
+| --- | --- |
+| [**QuechuaTok**](https://github.com/mcontrerasmalpar-pixel/QuechuaTok) | Morphological tokenization benchmark for Southern Quechua. [arXiv:2606.23943](https://arxiv.org/abs/2606.23943). PRPE MorphAcc **83.33%** vs BPE **6.67%**. |
+| [**khipu-ml**](https://github.com/mcontrerasmalpar-pixel/khipu-ml) | Pattern mining on Inca khipus (UMAP + HDBSCAN, XGBoost + SHAP) using Harvard’s Open Khipu Repository. |
+| [**TeamPulse**](https://github.com/mcontrerasmalpar-pixel/teampulse) | Paste a meeting transcript, get decisions, tasks, and blockers. Gemini, Claude, GPT-4, Mistral, or Ollama. |
+| [**Doodio**](https://github.com/mcontrerasmalpar-pixel/Doodio) | Doodles gallery and daily doodles — draw, save, share. |
+| [**family-bridge**](https://github.com/mcontrerasmalpar-pixel/family-bridge) | Bilingual chat ES↔FR with Claude. React + Vite PWA. |
+| [**MRI-brain-tumor**](https://github.com/mcontrerasmalpar-pixel/MRI-brain-tumor) | MRI brain-tumor analysis notebook. |
+
+Also shipping: [**PuntoPixel**](https://github.com/mcontrerasmalpar-pixel/PuntoPixel) (photo → cross-stitch / bead chart, in the browser).
 
 ---
 
+## QuechuaTok, in one paragraph
 
-## 🛠️ Tech Stack
+Compared BPE, Unigram LM, and WordPiece against a custom morphological segmenter (PRPE) on Southern Quechua. Fertility rate is not enough: BPE hit **6.67%** morphological boundary accuracy; PRPE hit **83.33%**. Paper: [arxiv.org/abs/2606.23943](https://arxiv.org/abs/2606.23943) · code: [QuechuaTok](https://github.com/mcontrerasmalpar-pixel/QuechuaTok).
+
+---
+
+## Tech stack
 
 **AI / ML / NLP**
 
@@ -55,21 +57,22 @@ Applied **UMAP + HDBSCAN** for clustering and **XGBoost + SHAP** for classificat
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
 
-**Frontend / Design**
+**Frontend / product**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub stats
 
 ![Maria's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mcontrerasmalpar-pixel&show_icons=true&theme=default&hide_border=true&count_private=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mcontrerasmalpar-pixel&layout=compact&theme=default&hide_border=true)
 
 ---
 
-*Open to AI Engineer, ML Engineer, or NLP roles — especially applied research, low-resource languages, and unstructured data problems. Available for remote work or relocation.*
+*Open to AI Engineer, ML Engineer, or NLP roles — applied research, low-resource languages, unstructured data. Remote or relocation.*
