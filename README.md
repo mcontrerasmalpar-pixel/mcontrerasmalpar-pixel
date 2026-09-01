@@ -1,6 +1,6 @@
 # Hi, I'm Maria Contreras 👋
 
-**AI Engineer · NLP Researcher · arXiv Author**
+**AI Engineer · NLP Researcher**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariacontrerasmalp)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.23943-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.23943)
@@ -42,11 +42,6 @@ Applied **UMAP + HDBSCAN** for clustering and **XGBoost + SHAP** for classificat
 
 ---
 
-### [MRI Brain Tumor Analysis](https://github.com/mcontrerasmalpar-pixel/MRI-brain-tumor)
-
-Classification of brain tumors from MRI scans using Computer Vision and Deep Learning.
-
----
 
 ## 🛠️ Tech Stack
 
