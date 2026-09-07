@@ -24,16 +24,14 @@ I work on **NLP for low-resource languages**, ML on unstructured data, and small
 
 ## Pinned
 
-The six repos on this profile:
-
 | Repo | What it is |
 | --- | --- |
+| [**Forge**](https://github.com/mcontrerasmalpar-pixel/forge-mcp-supabase) | MCP server + multi-tenant **RLS** on Supabase Edge Functions. JWT-scoped allowlisted tools; LLM optional. |
 | [**QuechuaTok**](https://github.com/mcontrerasmalpar-pixel/QuechuaTok) | Morphological tokenization benchmark for Southern Quechua. [arXiv:2606.23943](https://arxiv.org/abs/2606.23943). PRPE MorphAcc **83.33%** vs BPE **6.67%**. |
 | [**khipu-ml**](https://github.com/mcontrerasmalpar-pixel/khipu-ml) | Pattern mining on Inca khipus (UMAP + HDBSCAN, XGBoost + SHAP) using Harvard’s Open Khipu Repository. |
 | [**TeamPulse**](https://github.com/mcontrerasmalpar-pixel/teampulse) | Paste a meeting transcript, get decisions, tasks, and blockers. Gemini, Claude, GPT-4, Mistral, or Ollama. |
 | [**Doodio**](https://github.com/mcontrerasmalpar-pixel/Doodio) | Doodles gallery and daily doodles — draw, save, share. |
 | [**family-bridge**](https://github.com/mcontrerasmalpar-pixel/family-bridge) | Bilingual chat ES↔FR with Claude. React + Vite PWA. |
-| [**MRI-brain-tumor**](https://github.com/mcontrerasmalpar-pixel/MRI-brain-tumor) | MRI brain-tumor analysis notebook. |
 
 Also shipping: [**PuntoPixel**](https://github.com/mcontrerasmalpar-pixel/PuntoPixel) (photo → cross-stitch / bead chart, in the browser).
 
@@ -57,6 +55,11 @@ Compared BPE, Unigram LM, and WordPiece against a custom morphological segmenter
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
 
+**Backend / data**
+
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
 **Frontend / product**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -75,4 +78,4 @@ Compared BPE, Unigram LM, and WordPiece against a custom morphological segmenter
 
 ---
 
-*Open to AI Engineer, ML Engineer, or NLP roles — applied research, low-resource languages, unstructured data. Remote or relocation.*
+*Open to AI Engineer, ML Engineer, NLP, or Supabase/full-stack roles — applied research, low-resource languages, agent tooling. Remote or relocation.*
