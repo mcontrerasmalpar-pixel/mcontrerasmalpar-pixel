@@ -1,84 +1,50 @@
 # Hi, I'm Maria Contreras
 
-**AI Engineer · NLP · agent tooling · builder**
+**AI & Agent Tooling Engineer · ML systems where engineering meets design**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariacontrerasmalp)
-[![arXiv](https://img.shields.io/badge/arXiv-2606.23943-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.23943)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mcontrerasmalpar@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://mcontreras.space/)
+[Portfolio](https://mcontreras.space/) · [LinkedIn](https://www.linkedin.com/in/mariacontrerasmalp) · [Hugging Face](https://huggingface.co/makitty) · [ORCID](https://orcid.org/0009-0003-0749-4971) · [Email](mailto:mcontrerasmalpar@gmail.com)
 
 ---
 
-## About
+I build agent infrastructure, evaluation pipelines, and ML systems — from production MCP servers and guardrails to research on LLM internals and low-resource data. Background in art and anthropology: I think in systems, and I care how they feel to use.
 
-I ship **ML on messy structure**, **low-resource NLP**, and **AI tooling next to Postgres** — from research papers to Edge Functions agents can call safely.
+- **Agent tooling:** Author of [Forge](https://github.com/mcontrerasmalpar-pixel/Forge) (official MCP Registry) · MCP servers, agent skills, guardrails, and CI evals
+- **Research:** 4 papers on arXiv (NLP, structural ML) · EEML 2026 poster · Founder, [Disentangle Lab](https://github.com/Disentangle-Lab)
+- **Production focus:** Python, TypeScript, Kubernetes, cloud infrastructure, and AI system evaluation
+- **Independent work:** [Flows by Maky](https://flowsbymaky.lat) · Based in London (remote, or relocating in 2027)
 
-- Published: morphological tokenization for Southern Quechua ([arXiv:2606.23943](https://arxiv.org/abs/2606.23943))
-- Structural ML on Inka khipus (EEML 2026 poster, fully funded)
-- Supabase-native MCP + RLS multi-tenant demo ([Forge](https://github.com/mcontrerasmalpar-pixel/forge-mcp-supabase))
-- Systems Engineering student, graduating 2026 · remote or relocation
+## Agent Tooling & AI Systems
 
----
+| Project | Stack / Focus | What it is |
+|---|---|---|
+| [Forge](https://github.com/mcontrerasmalpar-pixel/Forge) | `MCP` · `Supabase` · `CI Evals` | Production MCP server on Supabase Edge Functions with JWT-scoped tools, multi-tenant RLS, read-only SQL guardrails, and automated CI evals. Listed in the official MCP Registry. |
+| [Text-Barrier-Detector](https://github.com/mcontrerasmalpar-pixel/Text-Barrier-Detector) | `MCP` · `Agent Skill` · `Offline NLP` | Offline plain-language checker for EN/ES docs. Ships as an MCP server and reusable skill for Claude Code, Cursor, and Claude Desktop. |
+| [TeamPulse](https://github.com/mcontrerasmalpar-pixel/Teampulse) | `Multi-LLM` · `Structured Extraction` | Meeting transcripts → decisions, tasks, and blockers across Gemini, Claude, GPT-4, Mistral, and Ollama. |
 
-## Signal map (what each repo proves)
+## Research · [Disentangle Lab](https://github.com/Disentangle-Lab)
 
-| Repo | What it demonstrates | Strong fit |
-| --- | --- | --- |
-| [**Khipu-ML**](https://github.com/mcontrerasmalpar-pixel/khipu-ml) | Structured ML pipeline: features → UMAP + HDBSCAN → XGBoost (F1 0.86) + paper | Research / applied ML (Meta, Amazon, HF) |
-| [**QuechuaTok**](https://github.com/mcontrerasmalpar-pixel/QuechuaTok) | Low-resource NLP, morphological tokenization, rigorous benchmark (PRPE **83.33%** vs BPE **6.67%**) | Hugging Face, Amazon NLP |
-| [**Forge**](https://github.com/mcontrerasmalpar-pixel/forge-mcp-supabase) | TypeScript, Supabase Edge Functions, **MCP server**, JWT-scoped tools, multi-tenant **RLS** | **Supabase**, AI platform / Amazon |
-| [**TeamPulse**](https://github.com/mcontrerasmalpar-pixel/Teampulse) | Multi-provider LLM app (Gemini, Claude, GPT-4, Mistral, Ollama) on meeting transcripts | Amazon, Meta product AI |
-| [**MRI-brain-tumor**](https://github.com/mcontrerasmalpar-pixel/MRI-brain-tumor) | Medical computer vision / image analysis | Amazon Health, Meta CV |
+*LLM inference, tokenization evaluation, and structural ML on low-resource & historical systems.*
 
-Portfolio site: [mcontreras.space](https://mcontreras.space/)
+| Project | What it is | Publication |
+|---|---|---|
+| [kv-cache-low-resources](https://github.com/Disentangle-Lab/kv-cache-low-resources) | Cross-lingual calibration bias in low-rank KV-cache compression (`Qwen3`, `Llama-3.2`). | [Zenodo](https://zenodo.org/doi/10.5281/zenodo.24619734) |
+| [QuechuaTok](https://github.com/Disentangle-Lab/QuechuaTok) | Morphological boundary accuracy benchmark for Southern Quechua tokenizers. | [arXiv:2606.23943](https://arxiv.org/abs/2606.23943) |
+| [HieroTok](https://github.com/Disentangle-Lab/HieroTok) | Morphological and multimodal tokenization benchmark for Earlier Egyptian hieroglyphs. | [Zenodo](https://zenodo.org/doi/10.5281/zenodo.24618798) |
+| [Khipu-ML](https://github.com/Disentangle-Lab/Khipu-ML) | Structural pattern mining and provenance auditing on Inka khipus (UMAP + HDBSCAN, F1 0.86). | [arXiv:2607.00185](https://arxiv.org/abs/2607.00185) · [2610.38580](https://arxiv.org/abs/2610.38580) · [2612.08613](https://arxiv.org/abs/2612.08613) |
 
----
+Also published open datasets on [Hugging Face](https://huggingface.co/makitty) for legacy low-resource corpora (Mochica, Puquina, Sechura, Cholón) and pre-registered khipu grammar studies.
 
-## Pinned
+## Interactive & Creative
 
-| Repo | One-liner |
-| --- | --- |
-| [**Forge**](https://github.com/mcontrerasmalpar-pixel/forge-mcp-supabase) | MCP + RLS on Supabase Edge Functions — agents debug Postgres without `service_role` in the client. |
-| [**QuechuaTok**](https://github.com/mcontrerasmalpar-pixel/QuechuaTok) | Morphological tokenization for Southern Quechua. [arXiv:2606.23943](https://arxiv.org/abs/2606.23943). |
-| [**khipu-ml**](https://github.com/mcontrerasmalpar-pixel/khipu-ml) | Pattern mining on Inca khipus (UMAP + HDBSCAN, XGBoost + SHAP). |
-| [**TeamPulse**](https://github.com/mcontrerasmalpar-pixel/Teampulse) | Transcript → decisions, tasks, blockers. Multi-provider LLM. |
-| [**Doodio**](https://github.com/mcontrerasmalpar-pixel/Doodio) | Doodles gallery — draw, save, share. |
-| [**family-bridge**](https://github.com/mcontrerasmalpar-pixel/family-bridge) | Bilingual chat ES↔FR with Claude. React + Vite PWA. |
+- [Doodio](https://github.com/mcontrerasmalpar-pixel/Doodio) — Draw anything, hear it as music (`Web Audio` · `Supabase`)
+- [El Niño Costero flood map](https://github.com/mcontrerasmalpar-pixel/el-nino-costero-flood-map) — Interactive flood-risk map for Peru, 2026–2027 (`Geospatial` · `Data Viz`)
 
-Also: [**PuntoPixel**](https://github.com/mcontrerasmalpar-pixel/PuntoPixel) · [**MRI-brain-tumor**](https://github.com/mcontrerasmalpar-pixel/MRI-brain-tumor)
+## Stack
 
----
-
-## Tech stack
-
-**AI / ML / NLP**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-**Backend / data / agents**
-
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Deno](https://img.shields.io/badge/Deno-000000?style=flat-square&logo=deno&logoColor=white)
-
-**Product**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+- **AI & Agent Tooling:** MCP · CI Evals · Python · PyTorch · Hugging Face · scikit-learn
+- **Backend & Infra:** TypeScript · FastAPI · Postgres · Supabase · Kubernetes · AWS
+- **Product & Design:** React · Next.js · Figma · Web Audio
 
 ---
 
-## GitHub stats
-
-![Maria's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mcontrerasmalpar-pixel&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mcontrerasmalpar-pixel&layout=compact&theme=default&hide_border=true)
-
----
-
-*Open to **AI Engineer**, **ML / NLP**, **Supabase / full-stack**, and agent-tooling roles. Remote or relocation.*
+Open to **AI / Agent Tooling**, **ML Engineering**, and **Design Engineering** roles (remote or relocating in 2027). Reach out via [email](mailto:mcontrerasmalpar@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mariacontrerasmalp).
