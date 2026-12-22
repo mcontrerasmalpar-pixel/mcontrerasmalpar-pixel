@@ -11,7 +11,7 @@ I build agent infrastructure, evaluation pipelines, and ML systems — from prod
 - **Agent tooling:** Author of [Forge](https://github.com/mcontrerasmalpar-pixel/Forge) (official MCP Registry) · MCP servers, agent skills, guardrails, and CI evals
 - **Research:** 4 papers on arXiv (NLP, structural ML) · EEML 2026 poster · Founder, [Disentangle Lab](https://github.com/Disentangle-Lab)
 - **Production focus:** Python, TypeScript, Kubernetes, cloud infrastructure, and AI system evaluation
-- **Independent work:** [Flows by Maky](https://flowsbymaky.lat) · Based in London (remote, or relocating in 2027)
+- **Independent work:** [Flows by Maky](https://flowsbymaky.lat) · Based in London 
 
 ## Agent Tooling & AI Systems
 
